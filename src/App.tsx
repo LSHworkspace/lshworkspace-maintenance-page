@@ -36,7 +36,7 @@ const App: React.FC = () => {
       <section className="message">
         <p className="service-name">LSHworkspace · System maintenance</p>
         <h1 id="maintenance-title">
-          <span>더 깊은 경험을 위해</span>
+          <span>더 깊은 경험을 위해 유효 수뱀과 함께~</span>
           <span>잠시 멈춥니다.</span>
         </h1>
         <p className="description">
