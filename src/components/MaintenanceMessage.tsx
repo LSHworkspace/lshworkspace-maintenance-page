@@ -29,7 +29,7 @@ export const MaintenanceMessage: React.FC = () => {
                     <motion.h1
                         className="font-thin bg-clip-text text-transparent bg-gradient-to-tr from-indigo-500 via-purple-400 to-pink-400 bg-repeat drop-shadow-lg shadow-white"
                     >
-                        LSHworkspace
+                        LSHworkspace 유효 수뱀 화이팅!!
                     </motion.h1>
                 </motion.div>
                 <motion.div
